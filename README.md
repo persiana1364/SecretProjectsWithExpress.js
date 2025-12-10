@@ -48,7 +48,7 @@ Password to access the secret page:
 
 ILoveProgramming
 
-🧠 What I Learned
+- What I Learned
 
 How to use express.urlencoded() to parse form data
 
@@ -60,12 +60,12 @@ How the flow of GET → POST → Response works
 
 How to structure a simple Express.js app
 
-🌱 Why This Project?
+- Why This Project?
 
 This was a practice step in my Node.js & backend journey.
 It helped me understand Express middleware, routing logic, and handling user input.
 
-🛠️ Technologies Used
+- Technologies Used
 
 Node.js
 
